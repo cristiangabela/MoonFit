@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Símbolo de MoonFit sobre fondo claro</title>
+  <rect width="512" height="512" rx="104" fill="#FFFFFF"/>
+  <circle cx="220" cy="256" r="166" fill="#06131C"/>
+  <circle cx="293" cy="208" r="143" fill="#FFFFFF"/>
+  <path d="M374 177 399 231 453 256 399 281 374 335 349 281 295 256 349 231Z" fill="#B8EF3D"/>
+</svg>
