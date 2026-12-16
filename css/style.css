@@ -1,3 +1,11 @@
+/*Reinicio*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
 /* Fuente para titulos */
 @font-face {
     font-family: 'Titulos';
@@ -26,15 +34,6 @@
     font-weight: normal;
     font-style: italic;
     font-display: swap;
-}
-
-/*Reinicio*/
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    list-style: none;
 }
 
 
