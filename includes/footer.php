@@ -10,11 +10,11 @@
             <div class="footer-nav">
                 <h4>Explora MoonFit</h4>
                 <ul>
-                    <li><a href="./index.html">Inicio</a></li>
-                    <li> <a href="actividades.html">Actividades</a></li>
-                    <li> <a href="./instalaciones.html">Instalaciones</a></li>
-                    <li><a href="./tarifas.html">Tarifas</a></li>
-                    <li><a href="./contacto.html">Contacto</a></li>
+                    <li><a href="./index.php">Inicio</a></li>
+                    <li> <a href="actividades.php">Actividades</a></li>
+                    <li> <a href="./instalaciones.php">Instalaciones</a></li>
+                    <li><a href="./tarifas.php">Tarifas</a></li>
+                    <li><a href="./contacto.php">Contacto</a></li>
                 </ul>
             </div>
             <div class="footer-contacto">

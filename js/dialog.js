@@ -1,5 +1,5 @@
 /**
- * Gestiona la apertura y cierre de las ventanas de diálogo
+ * Gestiona la apertura y cierre de la ventana de diálogo para el inicio de sesión
  */
 
 /*
@@ -17,23 +17,8 @@ boton.addEventListener("click", function() {
 });
 });
 // Cierra el diálogo de acceso.
-cerrarAcceso.addEventListener("click", function() {
-    dialogoAcceso.close();
-});
-
-/**
- * Diálogo de búsqueda de entrenamientos.
- */
-const dialogoEntrenamiento = document.getElementById("dialog-entrenamiento");
-// Botón para abrir el diálogo de búsqueda de entrenamientos.
-const botonEntrenamiento = document.getElementById("hero-boton-main");
-// Botón para cerrar el diálogo de búsqueda de entrenamientos.
-const cerrarEntrenamiento = document.getElementById("cerrar-entrenamiento");
-// Abre el diálogo de entrenamiento.
-botonEntrenamiento.addEventListener("click", function() {
-    dialogoEntrenamiento.showModal();
-});
-// Cierra el diálogo de entrenamiento.
-cerrarEntrenamiento.addEventListener("click", function() {
-    dialogoEntrenamiento.close();
-});
+if (cerrarAcceso) {
+    cerrarAcceso.addEventListener("click", function() {
+        dialogoAcceso.close();
+    });
+}

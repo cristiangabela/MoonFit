@@ -2,9 +2,9 @@
 <main>
     <section class="hero">
         <div class="slider">
-            <img src="./images/slider/slider1.png" class="slide activo" alt="Hombre entrenando">
-            <img src="./images/slider/slider2.png" class="slide" alt="Mujer entrenando">
-            <img src="./images/slider/slider3.jpg" class="slide" alt="Clase grupal">
+            <img src="./images/slider/slider1.webp" class="slide activo" alt="Hombre entrenando">
+            <img src="./images/slider/slider2.webp" class="slide" alt="Mujer entrenando">
+            <img src="./images/slider/slider3.webp" class="slide" alt="Clase grupal">
         </div>
         <div class="hero-texto">
             <span class="hero-subtitulo">MOONFIT FITNESS CLUB</span>
@@ -110,8 +110,8 @@
         </div>
     </form>
 </dialog>
+<script src="./js/dialog-entrenamiento.js"></script>
 <script src="./js/slider.js"></script>
-<script src="./js/dialog-entrenamiento"></script>
 <?php 
 include_once("./includes/dialog-acceso.php");
 include_once("./includes/footer.php");

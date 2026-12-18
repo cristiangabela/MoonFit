@@ -1,14 +1,10 @@
-const slides = document.querySelectorAll('.slide');
-let actual = 0;
-
+const slides=document.querySelectorAll("slide");
+let actual=0;
 setInterval(() => {
-    slides[actual].classList.remove('activo');
-
+    slides[actual].classList.remove("activo");
     actual++;
-
-    if (actual >= slides.length) {
-        actual = 0;
+    if(actual>=slides.length){
+        actual=0;
     }
-
-    slides[actual].classList.add('activo');
+    slides[actual].classList.add("activo");
 }, 7000);
