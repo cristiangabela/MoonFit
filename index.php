@@ -22,7 +22,7 @@
     <section id="beneficios">
         <article>
             <img class="iconos" src="./assets/iconos/mancuerna.svg" alt="">
-            <div class="beneficio-texto">
+            <div class="beneficio-texto texto-oscuro">
                 <h2>Tu entrenamiento</h2>
                 <h3>Rutinas detalladas y planes adaptados</h3>
             </div>
@@ -30,14 +30,14 @@
         <article>
 
             <img class="iconos" src="./assets/iconos/calendario.svg" alt="">
-            <div class="beneficio-texto">
+            <div class="beneficio-texto texto-oscuro">
                 <h2>Reservas sencillas</h2>
                 <h3>Consulta horarios y reserva tu plaza en segundos</h3>
             </div>
         </article>
         <article>
             <img class="iconos" src="./assets/iconos/stats.svg" alt="">
-            <div class="beneficio-texto">
+            <div class="beneficio-texto texto-oscuro">
                 <h2>Progeso visible</h2>
                 <h3>Sigue tu evolución, tus marcas y tus objetivos personales</h3>
             </div>
@@ -67,28 +67,6 @@
         </div>
     </section>
 </main>
-<dialog id="dialog-acceso" class="dialog">
-    <h2>ACCESO</h2>
-    <form id="form-acceso" method="POST" action="" name="form-acceso">
-        <label for="nombre">Introduce tu nombre</label>
-        <input type="text" id="nombre" name="nombre" placeholder="Nombre de usuario" required>
-        <label for="password">Introduce tu contraseña</label>
-        <input type="password" name="password" id="password" placeholder="Contraseña" pattern="[a-zA-Z0-9]{8,16}"
-            title="La contraseña debe tener entre 8 y 16 caracteres alfanuméricos." required>
-
-        <input type="submit" name="enviar" id="enviar" value="Entrar">
-        <a href="recuperar-password.php" class="recuperar-password">
-            ¿Has olvidado tu contraseña?
-        </a>
-    </form>
-    <div class="registro">
-        <p>¿Todavía no tienes una cuenta?</p>
-        <a href="registro.php">Regístrate en MoonFit</a>
-    </div>
-    <div id="boton-cerrar">
-        <button type="button" id="cerrar-acceso">Cerrar</button>
-    </div>
-</dialog>
 <dialog id="dialog-entrenamiento" class="dialog">
     <h2>ENCUENTRA TU ENTRENAMIENTO</h2>
     <form id="f-entrenamiento" name="f-entrenamiento" method="GET" action="">
@@ -133,6 +111,8 @@
     </form>
 </dialog>
 <script src="./js/slider.js"></script>
-<script src="./js/dialog.js"></script>
 <script src="./js/dialog-entrenamiento"></script>
-<?php include_once("./includes/footer.php"); ?>
+<?php 
+include_once("./includes/dialog-acceso.php");
+include_once("./includes/footer.php");
+?>

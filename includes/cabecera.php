@@ -6,6 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tu gimnasio MoonFit</title>
     <link rel="stylesheet" href="./css/style.css">
+    <?php
+    if (isset($cssPagina)) {
+    ?>
+        <link rel="stylesheet" href="<?php echo $cssPagina ?>">
+    <?php
+    }
+    ?>
     <link rel="icon" type="image/png" href="./public/favicon-dark-512.png">
 </head>
 

@@ -1,0 +1,66 @@
+/* Hoja de estilo específica de instalaciones.php */
+.instalaciones{
+    background-color: rgba(244, 247, 247, 1);
+}
+.instalaciones h1{
+    color: olive;
+}
+
+.instalaciones-hero {
+    padding-top:2rem;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background-color: antiquewhite;
+}
+
+.instalaciones-hero img {
+    width:100%;
+    max-width: 70rem;
+    max-height: 40rem;
+}
+
+
+
+.instalaciones-hero2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.instalaciones-hero2 article {
+    padding:2rem;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    gap: 2rem;
+}
+.instalaciones-hero2 article:nth-child(odd){
+    flex-direction:row-reverse;
+
+}
+article{
+    margin:0 5rem;
+}
+article:nth-of-type(odd) {
+    background-color: antiquewhite;
+}
+
+.instalaciones-hero2 article img {
+    border-radius:0.3rem;
+    width: 40%;
+    height: 30%;
+    object-fit: cover;
+    box-shadow:1rem 1rem 1rem 1rem grey;
+    transition:transform 1s ease;
+}
+.instalaciones-hero2 article img:hover{
+    transform: scale(1.10);
+}
+.instalaciones-hero2-texto {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(13, 32, 43, 0.08);
+    width: 35rem;           
+    text-align: left;
+}

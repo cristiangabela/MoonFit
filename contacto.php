@@ -1,4 +1,7 @@
-<?php include_once ("./includes/cabecera.php");?>
+<?php 
+$cssPagina='./css/contacto.css';
+include_once ("./includes/cabecera.php");
+?>
 
     <main>
         

@@ -62,20 +62,6 @@ header {
 
 }
 
-.brand a {
-    display: flex;
-    font-weight: bolder;
-    color: white;
-    gap: 0.5em;
-    align-items: center;
-    text-decoration: none;
-}
-
-.brand h3 {
-    font-size: 2.5rem;
-
-}
-
 .logo {
     height: 2.5rem;
     width: 2.5rem;
@@ -405,15 +391,15 @@ a {
 
 .beneficio-texto {
     display: flex;
-
     flex-direction: column;
 }
-
-.beneficio-texto h2,
-.beneficio-texto h3 {
+.texto-oscuro h1,
+.texto-oscuro h2,
+.texto-oscuro h3 {
     color: rgba(13, 32, 43, 1);
-
 }
+
+
 
 .iconos {
     border: solid 1rem rgba(239, 251, 215, 1);
@@ -579,3 +565,4 @@ footer {
     color:#8A969D;
     align-items: center;
 }
+
