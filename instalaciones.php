@@ -1,47 +1,54 @@
 <?php
-$cssPagina = './css/instalaciones.css';
 include_once("./includes/cabecera.php");
 ?>
 
 <main class="instalaciones">
-    <section class="instalaciones-hero">
-        <div class="instalaciones-hero-texto texto-oscuro">
-            <h1> Tu espacio para moverte y progresar</h1>
-            <h2> En MoonFit encontrarás distintas zonas de entrenamiento</h2>
+    <section id="fondo-instalaciones" class="hero fondo">
+        <div class="hero-texto">
+            <span class="hero-subtitulo">INSTALACIONES MOONFIT</span>
+            <h1> Maxima amplitud.</h1>
+            <h1> Equipamiento top.</h1>
+            <h1> Tu lugar.</h1>
+            <p>Descubre en MoonFit espacios pensados para llevar<br>cada entrenamiento al siguiente nivel.</p>
         </div>
-        <img src="./images/instalaciones/general.webp" alt="Vista general del centro">
+        <div class="botones-hero">
+            <a href="#zonas" class="boton boton-primario boton-hero">Explora las zonas<i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+    </section>
+    <section id="zonas" class="seccion-intro">
+        
+            <h4>ZONAS DE MOONFIT</h4>
+            <h2>Zonas de entrenamiento</h2>
+            <p>Elige tu zona según lo que quieras entrenar hoy</p>
 
     </section>
-
-    <section class="instalaciones-hero2">
-        <article>
-            <div class="instalaciones-hero2-texto texto-oscuro">
+    <section class="hero2">
+        <article class="tarjetas texto-oscuro">
+            <div class="tarjeta">
+                <img src="./images/instalaciones/pesoLibre.webp" alt="Zona de peso libre">
+                <i class="fa-solid fa-dumbbell"></i>
                 <h2>Zona de peso libre</h2>
-                <h3 class="p-instalaciones">Entrena fuerza y trabaja cada grupo muscular con mancuernas, barras y discos.</h3>
+                <h3>Entrena fuerza y trabaja cada grupo muscular con mancuernas, barras y discos.</h3>
             </div>
-            <img class="img-instalaciones" src="./images/instalaciones/pesoLibre.webp" alt="Zona de pesos libres">
-        </article>
-        <article>
-            <div class="instalaciones-hero2-texto texto-oscuro">
+            <div class="tarjeta">
+                <img src="./images/instalaciones/maquinas.webp" alt="Zona de máquinas">
+                <i class="fa-solid fa-gears"></i>
                 <h2>Zona de máquinas</h2>
-                <h3 class="p-instalaciones">Encuentra diferentes equipos para realizar ejercicios guiados y entrenar a tu ritmo</h3>
+                <h3>Encuentra diferentes equipos para realizar ejercicios guiados y entrenar a tu ritmo</h3>
             </div>
-            <img class="img-instalaciones" src="./images/instalaciones/maquinas.webp" alt="Zona de máquinas">
-        </article>
-        <article>
-            <div class="instalaciones-hero2-texto texto-oscuro">
+            <div class="tarjeta">
+                <img src="./images/instalaciones/funcional.webp" alt="Zona de funcional">
+                <i class="fa-solid fa-bolt"></i>
                 <h2>Funcional</h2>
-                <h3 class="p-instalaciones">Mejora tu fuerza, coordinación y movilidad con ejercicios dinámicos</h3>
+                <h3>Mejora tu fuerza, coordinación y movilidad con ejercicios dinámicos</h3>
             </div>
-            <img class="img-instalaciones" src="./images/instalaciones/funcional.webp" alt="Zona de funcional">
-
-        </article>
-        <article>
-            <div class="instalaciones-hero2-texto texto-oscuro">
+            <div class="tarjeta">
+                <img src="./images/instalaciones/cardio.webp" alt="Zona de cardio">
+                <i class="fa-solid fa-heartbeat"></i>
                 <h2>Zona de cardio</h2>
-                <h3 class="p-instalaciones">Trabaja tu resistencia con equipos pensados para mantenerte en movimiento</h3>
+                <h3>Trabaja tu resistencia con equipos pensados para mantenerte en movimiento</h3>
             </div>
-            <img class="img-instalaciones" src="./images/instalaciones/cardio.webp" alt="Zona de cardio">
+
         </article>
     </section>
 
@@ -50,7 +57,7 @@ include_once("./includes/cabecera.php");
 
 </main>
 
-<?php 
+<?php
 include_once("./includes/dialog-acceso.php");
 include_once("./includes/footer.php");
 ?>

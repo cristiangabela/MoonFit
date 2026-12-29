@@ -1,10 +1,12 @@
-<?php include_once("./includes/cabecera.php"); ?>
+<?php
+include_once("./includes/cabecera.php");
+?>
 <main>
     <section class="hero">
         <div class="slider">
-            <img src="./images/slider/slider1.webp" class="slide activo" alt="Hombre entrenando">
-            <img src="./images/slider/slider2.webp" class="slide" alt="Mujer entrenando">
-            <img src="./images/slider/slider3.webp" class="slide" alt="Clase grupal">
+            <div id="fondo-index-slide1" class="slide activo"></div>
+            <div id="fondo-index-slide2" class="slide"></div>
+            <div id="fondo-index-slide3" class="slide"></div>
         </div>
         <div class="hero-texto">
             <span class="hero-subtitulo">MOONFIT FITNESS CLUB</span>
@@ -15,8 +17,8 @@
             </p>
         </div>
         <div class="botones-hero">
-            <button id="hero-boton-main" class="hero-boton">Encuentra tu entrenamiento</button>
-            <button id="hero-boton-segundo" class="hero-boton">Conoce MoonFit</button>
+            <a href="#beneficios" class="boton boton-primario boton-hero">Conoce MoonFit<i class="fa-solid fa-arrow-down"></i></a>
+            <button id="hero-boton-main" class="boton boton-secundario boton-hero">Encuentra tu entrenamiento</button>
         </div>
     </section>
     <section id="beneficios">
@@ -38,13 +40,13 @@
         <article>
             <img class="iconos" src="./assets/iconos/stats.svg" alt="">
             <div class="beneficio-texto texto-oscuro">
-                <h2>Progeso visible</h2>
+                <h2>Progreso visible</h2>
                 <h3>Sigue tu evolución, tus marcas y tus objetivos personales</h3>
             </div>
         </article>
     </section>
-    <section class="hero2">
-        <div class="columnas" id="columna1">
+    <section class="hero2 hero2-columnas">
+        <div id="columna1">
             <h4>UNA EXPERIENCIA CONECTADA</h4>
             <h2>Todo lo que necesitas para avanzar</h2>
             <p>MoonFit conecta a los socios y profesionales del gimnasio para que cada entrenamiento tenga un
@@ -57,12 +59,12 @@
                 <li><img class="icono-check iconos" src="./assets/iconos/check.svg" alt="">Evolución y objetivos en
                     un panel personal</li>
             </ul>
-            <button class="login" id="boton-tu-espacio">
+            <button class="boton boton-primario boton-sm boton-icono login" id="boton-tu-espacio">
                 Explora tu espacio
                 <img src="./assets/iconos/flecha-der.svg" alt="">
             </button>
         </div>
-        <div class="columnas" id="columna2">
+        <div id="columna2">
             <img id="dashboard" src="./images/dashboard.webp" alt="Dashboard del panel personal de MoonFit">
         </div>
     </section>
@@ -81,7 +83,7 @@
         </select>
         <label for="nivel">¿Cuál es tu nivel?</label>
         <select id="nivel" name="nivel" required>
-            <option value="">Selecciona tu objetivo</option>
+            <option value="">Selecciona tu nivel</option>
             <option value="principiante">Principiante</option>
             <option value="medio">Intermedio</option>
             <option value="avanzado">Avanzado</option>
@@ -105,14 +107,14 @@
             <option value="5">5 o más días por semana</option>
         </select>
         <div class="formulario-botones">
-            <button type="submit">Buscar entrenamiento</button>
-            <button type="button" id="cerrar-entrenamiento">Cancelar</button>
+            <button type="submit" class="boton boton-primario boton-sm">Buscar entrenamiento</button>
+            <button type="button" id="cerrar-entrenamiento" class="boton boton-contorno boton-sm">Cancelar</button>
         </div>
     </form>
 </dialog>
 <script src="./js/dialog-entrenamiento.js"></script>
 <script src="./js/slider.js"></script>
-<?php 
+<?php
 include_once("./includes/dialog-acceso.php");
 include_once("./includes/footer.php");
 ?>

@@ -1,4 +1,4 @@
-const slides=document.querySelectorAll("slide");
+const slides=document.querySelectorAll(".slide");
 let actual=0;
 setInterval(() => {
     slides[actual].classList.remove("activo");

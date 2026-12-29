@@ -5,14 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tu gimnasio MoonFit</title>
-    <link rel="stylesheet" href="./css/style.css">
-    <?php
-    if (isset($cssPagina)) {
-    ?>
-        <link rel="stylesheet" href="<?php echo $cssPagina ?>">
-    <?php
-    }
-    ?>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/web.css">
+    <link rel="stylesheet" href="./assets/iconos/css/all.min.css">
     <link rel="icon" type="image/png" href="./public/favicon-dark-512.png">
 </head>
 
@@ -33,11 +28,8 @@
             <a href="./contacto.php">Contacto</a>
         </nav>
 
-        <div class="botones">
             <ul class="botones-nav">
-                <li><button id="registro" class="boton-nav">Hazte Socio</button></li>
-                <li><button class="login boton-nav">Acceso usuario</button></li>
+                <li><button id="registro" class="boton boton-secundario">Hazte Socio</button></li>
+                <li><button class="boton boton-primario login">Acceso usuario</button></li>
             </ul>
-        </div>
-
     </header>

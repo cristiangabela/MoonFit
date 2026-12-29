@@ -21,7 +21,6 @@
                 <h4>Contacto</h4>
                 <p><a href="http://www.instagram.com"><img src="./assets/iconos/instagram.svg" alt="Instagram"></a></p>
                 <p><a href="mailto:crigarabe@alu.edu.gva.es"><img src="./assets/iconos/mail.svg" alt="Correo"></a></p>
-                <p></p>
             </div>
         </div>
         <div class="footer-inferior">
