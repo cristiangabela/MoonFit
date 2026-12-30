@@ -1,6 +1,6 @@
 <?php
-include_once("./includes/cabecera.php");
-require_once("./includes/provisionalListaActividades.php");
+include_once("./includes/public/cabecera.php");
+require_once("./includes/public/provisionalListaActividades.php");
 ?>
 <main>
   <section id="fondo-actividades" class="hero fondo">
@@ -38,6 +38,6 @@ require_once("./includes/provisionalListaActividades.php");
   </section>
 </main>
 <?php
-include_once("./includes/dialog-acceso.php");
-include_once("./includes/footer.php");
+include_once("./includes/public/dialog-acceso.php");
+include_once("./includes/public/footer.php");
 ?>

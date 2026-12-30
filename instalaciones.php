@@ -1,5 +1,5 @@
 <?php
-include_once("./includes/cabecera.php");
+include_once("./includes/public/cabecera.php");
 ?>
 
 <main class="instalaciones">
@@ -58,6 +58,6 @@ include_once("./includes/cabecera.php");
 </main>
 
 <?php
-include_once("./includes/dialog-acceso.php");
-include_once("./includes/footer.php");
+include_once("./includes/public/dialog-acceso.php");
+include_once("./includes/public/footer.php");
 ?>

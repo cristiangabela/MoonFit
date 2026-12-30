@@ -1,5 +1,5 @@
 <?php
-include_once("./includes/cabecera.php");
+include_once("./includes/public/cabecera.php");
 ?>
 <main>
     <section class="hero">
@@ -59,9 +59,9 @@ include_once("./includes/cabecera.php");
                 <li><img class="icono-check iconos" src="./assets/iconos/check.svg" alt="">Evolución y objetivos en
                     un panel personal</li>
             </ul>
-            <button class="boton boton-primario boton-sm boton-icono login" id="boton-tu-espacio">
+            <button class="boton boton-primario boton-sm login" id="boton-tu-espacio">
                 Explora tu espacio
-                <img src="./assets/iconos/flecha-der.svg" alt="">
+                <i class="fa-solid fa-arrow-right"></i>
             </button>
         </div>
         <div id="columna2">
@@ -115,6 +115,6 @@ include_once("./includes/cabecera.php");
 <script src="./js/dialog-entrenamiento.js"></script>
 <script src="./js/slider.js"></script>
 <?php
-include_once("./includes/dialog-acceso.php");
-include_once("./includes/footer.php");
+include_once("./includes/public/dialog-acceso.php");
+include_once("./includes/public/footer.php");
 ?>

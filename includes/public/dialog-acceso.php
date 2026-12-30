@@ -8,7 +8,7 @@
         <input type="submit" name="enviar" id="enviar" class="boton boton-primario boton-sm boton-bloque" value="Entrar">
         <a class="recuperar-password" href="#">¿Has olvidado tu contraseña?</a>
         <p class="registro">¿No tienes cuenta? <a href="#">Regístrate</a></p>
-        <button type="button" id="cerrar-acceso" class="boton boton-contorno boton-sm alinear-fin">Salir</button>
+        <button type="button" id="cerrar-acceso" class="boton boton-contorno boton-sm">Salir</button>
     </form>
 </dialog>
 <script src="./js/dialog.js"></script>

@@ -1,5 +1,5 @@
 <?php
-include_once("./includes/cabecera.php");
+include_once("./includes/public/cabecera.php");
 if (isset($_POST['enviar'])) {
     $nombre = trim($_POST['contacto-nombre']);
     $apellido = trim($_POST['contacto-apellidos']);
@@ -69,5 +69,5 @@ if (isset($_POST['enviar'])) {
     </section>
 </main>
 <script src="./js/validarFormulario.js"></script>
-<?php include_once("./includes/dialog-acceso.php"); ?>
-<?php include_once("./includes/footer.php"); ?>
+<?php include_once("./includes/public/dialog-acceso.php"); ?>
+<?php include_once("./includes/public/footer.php"); ?>

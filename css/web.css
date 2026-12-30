@@ -22,11 +22,6 @@ header {
     font-size: 2.5rem;
 }
 
-.logo {
-    height: 2.5rem;
-    width: 2.5rem;
-}
-
 .nav-acceso {
     display: flex;
     color: antiquewhite;
@@ -56,6 +51,11 @@ header {
 .botones-nav .boton:hover {
     color: white;
     font-weight: bolder;
+}
+
+/* ===== Desplazamiento enlaces ===== */
+html {
+    scroll-behavior: smooth;
 }
 
 /* ===== Hero ===== */
@@ -282,6 +282,10 @@ header {
     width: 100%;
 }
 
+#boton-tu-espacio {
+    margin-top: 3rem;
+}
+
 #dashboard {
     width: 100%;
     transform: perspective(1000px) rotateY(-10deg) rotateX(4deg);
@@ -301,6 +305,15 @@ header {
     font-size: 1.4rem;
     padding: 2rem;
     gap: 1rem;
+}
+
+.seccion-intro>:nth-child(1) {
+    border-bottom: 0.2rem solid rgba(100, 137, 14, 1);
+    width: fit-content;
+}
+
+.seccion-intro>:nth-child(2) {
+    text-shadow: 0.1rem 0.1rem 0.35rem rgba(0, 0, 0, 0.45);
 }
 
 /* ===== Tarjetas ===== */
@@ -336,12 +349,14 @@ header {
     font-size: 1.5rem;
     margin: 1rem 0;
 }
-#lista-tarifas ul{
-    align-self:center;
+
+#lista-tarifas ul {
+    align-self: center;
     text-align: left;
-    
+
 }
-#lista-tarifas .tarjeta i{
+
+#lista-tarifas .tarjeta i {
     width: auto;
     height: auto;
     background: none;
@@ -350,6 +365,7 @@ header {
     margin: 0 0.5rem 1rem 0;
     color: darkseagreen;
 }
+
 .tarjeta img {
     width: 100%;
     object-fit: cover;
@@ -368,7 +384,8 @@ header {
 .tarjeta:hover {
     transform: scale(1.04);
 }
-.destacada{
+
+.destacada {
     border: 0.2rem solid #B8EF3D;
     box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.2);
 }
@@ -390,9 +407,11 @@ header {
     gap: 0.4rem;
     border: none;
 }
-#contacto-mensaje{
-    resize:none;
+
+#contacto-mensaje {
+    resize: none;
 }
+
 .campo {
     font-family: inherit;
     font-weight: bolder;
@@ -507,4 +526,105 @@ footer {
     justify-content: center;
     color: #8A969D;
     align-items: center;
+}
+
+/* ===== Diálogos y formularios ===== */
+.dialog {
+    width: 35rem;
+    margin: auto;
+    padding: 2.5rem;
+    background-color: rgba(6, 19, 28, 1);
+    color: white;
+    border: 0.1rem solid rgba(184, 239, 61, 1);
+    border-radius: 0.8rem;
+}
+
+.dialog h2,
+.dialog input,
+.dialog select {
+    font-family: inherit;
+}
+
+.dialog h2 {
+    margin: 0 0 2rem;
+    color: rgba(184, 239, 61, 1);
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+.dialog label {
+    color: antiquewhite;
+    font-weight: bolder;
+}
+
+.dialog input[type="text"],
+.dialog input[type="password"],
+.dialog select {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    background-color: antiquewhite;
+    color: rgba(6, 19, 28, 1);
+    border: 0.2rem solid rgb(143, 188, 143);
+    border-radius: 0.3rem;
+    font-size: 1rem;
+    transition: border-color 0.2s, background-color 0.5s;
+}
+
+.dialog input[type="text"]:focus,
+.dialog input[type="password"]:focus,
+.dialog select:focus {
+    outline: none;
+    border-color: rgba(184, 239, 61, 1);
+    background-color: rgb(243, 252, 221);
+}
+
+.dialog input[type="submit"]:focus {
+    outline: none;
+}
+
+.dialog::backdrop {
+    background-color: rgba(6, 19, 28, 0.6);
+}
+
+.formulario-botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1.5rem;
+}
+
+.dialog a {
+    text-decoration: none;
+    color: rgba(184, 239, 61, 1);
+    font-family: inherit;
+    transition: color 0.2s;
+}
+
+.dialog a:hover {
+    color: rgb(143, 188, 143);
+    text-decoration: underline;
+}
+
+.dialog option {
+    background-color: antiquewhite;
+    color: rgba(6, 19, 28, 1);
+}
+
+.dialog form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+#cerrar-acceso {
+    align-self: flex-end;
+}
+
+.recuperar-password {
+    align-self: center;
+    font-size: 0.9rem;
+}
+
+.registro {
+    text-align: center;
+    font-size: 0.9rem;
 }
